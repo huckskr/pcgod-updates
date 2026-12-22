@@ -1,10 +1,10 @@
 {
-  "version": "0.3.1",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.3.1.exe",
-  "size": 4335849,
-  "sha256": "4ba78c686c43d2db44bfc009b1b05144ed914f046e8b9db41fa2d01a1399e9af",
+  "version": "0.4.0",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.4.0.exe",
+  "size": 4462614,
+  "sha256": "e901633c1516bfdec4c9c6988420ed8eae1ae77fee7ade8135c1518987b0e269",
   "notes": {
-    "tr": "Telefonu bul (sessizdeyken bile çalar), bilgisayarın ses çıkışını telefondan seçme, çalan şarkı/video bilgisi ve ±10 sn. Telefon uygulaması kapalıyken de bağlı kalabilir. Güncellemeler artık Ayarlar'ın ilk sayfasında ve sistem tepsisi menüsünde. Telefondaki PCGod'u da 0.3.0'a güncelleyin.",
-    "en": "Find my phone (rings even on silent), choose the PC's sound output from the phone, now playing with ±10 s. The phone can stay connected with the app closed. Updates are now on the first page of Settings and in the tray menu. Update the phone app to 0.3.0 too."
+    "tr": "Telefon artık bilgisayarın web kamerası olabilir (Windows 11): Zoom, Teams, Meet, Discord ve OBS'de “PCGod Kamera”yı seçin. PCGod penceresindeki Kamera sayfasından bir kez kurun ve açın; her telefon için Kamera iznini ayrıca açın. Telefondaki PCGod'u da 0.5.0'a güncelleyin.",
+    "en": "Your phone can now be this PC's webcam (Windows 11): pick “PCGod Camera” in Zoom, Teams, Meet, Discord or OBS. Set it up once and turn it on from the Camera page in the PCGod window, and turn on the Camera permission for each phone. Update the phone app to 0.5.0 too."
   }
 }
