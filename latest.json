@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.2.0.exe",
+  "size": 4251925,
+  "sha256": "3732c94cb519de1ea47577173bbc0949b737162ae63b6518512fe455d0df0fcd",
+  "notes": {
+    "tr": "Kara delik görünümlü havuz, çökmeye karşı korunan motor, tek tıkla güncelleme.",
+    "en": "A black-hole drop pool, an engine that survives faults, one-click updates."
+  }
+}
