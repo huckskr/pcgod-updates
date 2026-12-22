@@ -1,10 +1,10 @@
 {
-  "version": "0.2.0",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.2.0.exe",
-  "size": 4251925,
-  "sha256": "3732c94cb519de1ea47577173bbc0949b737162ae63b6518512fe455d0df0fcd",
+  "version": "0.3.0",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.3.0.exe",
+  "size": 4332977,
+  "sha256": "db016f8505622b7499e17086e7f3d48bbd6238db02908788d9be874776f64f08",
   "notes": {
-    "tr": "Kara delik görünümlü havuz, çökmeye karşı korunan motor, tek tıkla güncelleme.",
-    "en": "A black-hole drop pool, an engine that survives faults, one-click updates."
+    "tr": "Telefonu bul (sessizdeyken bile çalar), bilgisayarın ses çıkışını telefondan seçme, çalan şarkı/video bilgisi ve ±10 sn. Telefon uygulaması kapalıyken de bağlı kalabilir. Telefondaki PCGod'u da 0.3.0'a güncelleyin.",
+    "en": "Find my phone (rings even on silent), choose the PC's sound output from the phone, now playing with ±10 s. The phone can stay connected with the app closed. Update the phone app to 0.3.0 too."
   }
 }
