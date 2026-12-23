@@ -1,10 +1,10 @@
 {
-  "version": "0.4.0",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.4.0.exe",
-  "size": 4462614,
-  "sha256": "e901633c1516bfdec4c9c6988420ed8eae1ae77fee7ade8135c1518987b0e269",
+  "version": "0.5.0",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.5.0.exe",
+  "size": 4560102,
+  "sha256": "cb9535d8f1f02f3a2f98d231dc3d724bc50324a6da6c5dd77df8ef4dabc9c487",
   "notes": {
-    "tr": "Telefon artık bilgisayarın web kamerası olabilir (Windows 11): Zoom, Teams, Meet, Discord ve OBS'de “PCGod Kamera”yı seçin. PCGod penceresindeki Kamera sayfasından bir kez kurun ve açın; her telefon için Kamera iznini ayrıca açın. Telefondaki PCGod'u da 0.5.0'a güncelleyin.",
-    "en": "Your phone can now be this PC's webcam (Windows 11): pick “PCGod Camera” in Zoom, Teams, Meet, Discord or OBS. Set it up once and turn it on from the Camera page in the PCGod window, and turn on the Camera permission for each phone. Update the phone app to 0.5.0 too."
+    "tr": "Telefon artık bilgisayarın mikrofonu da olabilir: ücretsiz VB-CABLE'ı bir kez kurun, PCGod penceresindeki Mikrofon sayfasından açın ve uygulamada mikrofon olarak “CABLE Output”u seçin. Yeni Stüdyo: Kamera sayfasında telefonun görüntüsü canlı görünür; kamerayı, mikrofonu ve ayarlarını buradan açıp kapatabilirsiniz (açmak için telefonda kamera ekranı açık olmalı). Telefondaki PCGod'u da 0.6.0'a güncelleyin.",
+    "en": "Your phone can now be this PC's microphone too: install the free VB-CABLE once, turn it on from the Microphone page in the PCGod window and pick “CABLE Output” as the microphone in your app. New studio: the Camera page shows the phone's picture live and turns its camera, microphone and their settings on and off (turning on needs the camera screen open on the phone). Update the phone app to 0.6.0 too."
   }
 }
