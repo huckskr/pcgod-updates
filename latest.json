@@ -1,10 +1,10 @@
 {
-  "version": "0.5.1",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.5.1.exe",
-  "size": 5925849,
-  "sha256": "6c8460b09aca596ec264043493e16dbfc67bc47881c0d76c72eb80762022f61e",
+  "version": "0.6.0",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.6.0.exe",
+  "size": 5990563,
+  "sha256": "e2bf4681eaf6bb322d04266e439e925ea542c39a6bce33e46a54fb0353893ec0",
   "notes": {
-    "tr": "VB-CABLE artık PCGod'un içinde: Mikrofon sayfasında “VB-CABLE'ı kur”a basın, Windows bir kez izin ister ve kurulum kendiliğinden yapılır. Hiçbir siteye gitmeniz ya da bir şey indirmeniz gerekmez.",
-    "en": "VB-CABLE now comes with PCGod: press “Install VB-CABLE” on the Microphone page, Windows asks for permission once and it installs by itself. No website to visit, nothing to download."
+    "tr": "Telefon bildirimleri artık bilgisayarda: köşede kart olarak çıkar, içindeki kodu kopyalayabilir ya da imleç boş bir kutudaysa kendiliğinden yazdırabilirsiniz (Enter'a basmaz). Kamera ve mikrofon tek sayfada: PCGod Cam. Telefonda da PCGod 0.7.0 gerekir.",
+    "en": "Phone notifications now show on the PC: a card in the corner, with any code ready to copy, or typed by itself into the empty field you are in (it never presses Enter). Camera and microphone on one page: PCGod Cam. The phone needs PCGod 0.7.0 too."
   }
 }
