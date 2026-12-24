@@ -1,10 +1,10 @@
 {
-  "version": "0.7.0",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.0.exe",
-  "size": 6656316,
-  "sha256": "20fdc982004c2abe1a7bb60ebd41d984ca406db26032d4ffa719816330c76545",
+  "version": "0.7.1",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.1.exe",
+  "size": 6659527,
+  "sha256": "8331841bddf2f6565dd716dad7a645bf20ce78b4c86fed2cdbf49e1a7a2f7020",
   "notes": {
-    "tr": "Telefonla kilit açma: bilgisayar oturum açma ya da kilit ekranındayken Windows şifreni telefondan gir (Ayarlar › Telefonla kilit açma, bir kez Windows izni ister). Henüz gerçek bir bilgisayarda denenmedi; ilk denemeyi ikinci bir yönetici hesabı varken yap. Telefonda PCGod 0.9.0 gerekir.",
-    "en": "Unlock with your phone: type your Windows password from the phone while the PC is at its sign-in or lock screen (Settings › Unlock with your phone; Windows asks once). Not yet tried on a real PC; try it first with a second administrator account. Needs PCGod 0.9.0 on the phone."
+    "tr": "Telefonla kilit açmada PIN değil hesabın şifresi gerektiği açıkça yazıyor; Windows'ta \"yalnızca Windows Hello ile oturum açma\" açıksa pencere bunu söyleyip ayarı tek tıkla açıyor. Güncelleme indirmeden önce kanalı yeniden okuyor, böylece \"İndirme yarıda kaldı\" hatası tekrar etmiyor. Telefonda PCGod 0.9.1 ya da daha yenisi önerilir.",
+    "en": "Unlocking with your phone now says plainly that it needs the account password, not the PIN; if Windows' \"only allow Windows Hello sign-in\" is on, the window says so and opens that setting in one click. Updates read the channel again before downloading, so \"Download stopped halfway\" no longer repeats. PCGod 0.9.1 or newer is suggested on the phone."
   }
 }
