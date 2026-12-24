@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.6.0.exe",
-  "size": 5990563,
-  "sha256": "e2bf4681eaf6bb322d04266e439e925ea542c39a6bce33e46a54fb0353893ec0",
+  "version": "0.6.1",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.6.1.exe",
+  "size": 5996894,
+  "sha256": "ea6952b742a876ad7f1802059ccc09b96848bede43b46f1503708bfaf0b68eaa",
   "notes": {
-    "tr": "Telefon bildirimleri artık bilgisayarda: köşede kart olarak çıkar, içindeki kodu kopyalayabilir ya da imleç boş bir kutudaysa kendiliğinden yazdırabilirsiniz (Enter'a basmaz). Kamera ve mikrofon tek sayfada: PCGod Cam. Telefonda da PCGod 0.7.0 gerekir.",
-    "en": "Phone notifications now show on the PC: a card in the corner, with any code ready to copy, or typed by itself into the empty field you are in (it never presses Enter). Camera and microphone on one page: PCGod Cam. The phone needs PCGod 0.7.0 too."
+    "tr": "Bildirimler artık tek kart: aynı mesaj için iki kart çıkmaz. Kartın buzlu camı kendi şeklinde, arkasında keskin köşeli kutu kalmaz. Telefonda PCGod 0.7.1 ya da üstü önerilir.",
+    "en": "Notifications now show as one card: the same message no longer appears twice. The card's frosted glass follows its own shape, with no hard-edged box behind it. PCGod 0.7.1 or later is recommended on the phone."
   }
 }
