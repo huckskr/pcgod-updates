@@ -1,10 +1,10 @@
 {
-  "version": "0.6.1",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.6.1.exe",
-  "size": 5996894,
-  "sha256": "ea6952b742a876ad7f1802059ccc09b96848bede43b46f1503708bfaf0b68eaa",
+  "version": "0.7.0",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.0.exe",
+  "size": 6656316,
+  "sha256": "20fdc982004c2abe1a7bb60ebd41d984ca406db26032d4ffa719816330c76545",
   "notes": {
-    "tr": "Bildirimler artık tek kart: aynı mesaj için iki kart çıkmaz. Kartın buzlu camı kendi şeklinde, arkasında keskin köşeli kutu kalmaz. Telefonda PCGod 0.7.1 ya da üstü önerilir.",
-    "en": "Notifications now show as one card: the same message no longer appears twice. The card's frosted glass follows its own shape, with no hard-edged box behind it. PCGod 0.7.1 or later is recommended on the phone."
+    "tr": "Telefonla kilit açma: bilgisayar oturum açma ya da kilit ekranındayken Windows şifreni telefondan gir (Ayarlar › Telefonla kilit açma, bir kez Windows izni ister). Henüz gerçek bir bilgisayarda denenmedi; ilk denemeyi ikinci bir yönetici hesabı varken yap. Telefonda PCGod 0.9.0 gerekir.",
+    "en": "Unlock with your phone: type your Windows password from the phone while the PC is at its sign-in or lock screen (Settings › Unlock with your phone; Windows asks once). Not yet tried on a real PC; try it first with a second administrator account. Needs PCGod 0.9.0 on the phone."
   }
 }
