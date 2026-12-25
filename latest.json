@@ -1,10 +1,10 @@
 {
-  "version": "0.7.4",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.4.exe",
-  "size": 7190850,
-  "sha256": "8ce8cdf59b52cbd8c2125a244e5feabd15025c85cf9e5adb3fd80ad888e1cfc9",
+  "version": "0.7.5",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.5.exe",
+  "size": 7206417,
+  "sha256": "b5f319d8f3ebbc15fd13e0b51845eb9e3b085b3ee15a6388547fc957367455d9",
   "notes": {
-    "tr": "Ev dışından bağlanmak için evde önce bağlanmak gerekmez; özellik varsayılan olarak açık. Ekran paylaşımı artık akıcı video (30–60 kare/sn), ağa göre kendini ayarlar.",
-    "en": "No need to connect at home first to reach this PC away from home; it is on by default. Screen sharing is now smooth video (30–60 frames/s) that adapts to the network."
+    "tr": "Telefon eşleştirme kodu artık çok daha hızlı okunuyor (telefonda PCGod 0.9.6 gerekir). Ekran görüntüsü, ekran kartı destekliyorsa onun kodlayıcısıyla gönderiliyor; desteklemezse eskisi gibi çalışır.",
+    "en": "The pairing code now reads much faster (needs PCGod 0.9.6 on the phone). The screen is sent with the graphics card's own encoder where it can; otherwise as before."
   }
 }
