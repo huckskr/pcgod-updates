@@ -1,10 +1,10 @@
 {
-  "version": "0.7.5",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.5.exe",
-  "size": 7206417,
-  "sha256": "b5f319d8f3ebbc15fd13e0b51845eb9e3b085b3ee15a6388547fc957367455d9",
+  "version": "0.7.6",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.6.exe",
+  "size": 7202792,
+  "sha256": "245775fa8e64306bb88504ead548b00b15170d06f7b67f49ce5b789519ec34ca",
   "notes": {
-    "tr": "Telefon eşleştirme kodu artık çok daha hızlı okunuyor (telefonda PCGod 0.9.6 gerekir). Ekran görüntüsü, ekran kartı destekliyorsa onun kodlayıcısıyla gönderiliyor; desteklemezse eskisi gibi çalışır.",
-    "en": "The pairing code now reads much faster (needs PCGod 0.9.6 on the phone). The screen is sent with the graphics card's own encoder where it can; otherwise as before."
+    "tr": "Eşleştirme kodu daha büyük gösteriliyor; telefon kodu daha çabuk ve daha uzaktan yakalıyor. En iyi sonuç için telefonda PCGod 0.9.9 kullan.",
+    "en": "The pairing code is shown larger, so the phone catches it sooner and from further away. Works best with PCGod 0.9.9 on the phone."
   }
 }
