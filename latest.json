@@ -1,10 +1,10 @@
 {
-  "version": "0.7.6",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.6.exe",
-  "size": 7202792,
-  "sha256": "245775fa8e64306bb88504ead548b00b15170d06f7b67f49ce5b789519ec34ca",
+  "version": "0.7.7",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.7.exe",
+  "size": 7204484,
+  "sha256": "95c88d14503a73dba31c3f85cc05e7f11df10c2a71d6745baaba380c8b076818",
   "notes": {
-    "tr": "Eşleştirme kodu daha büyük gösteriliyor; telefon kodu daha çabuk ve daha uzaktan yakalıyor. En iyi sonuç için telefonda PCGod 0.9.9 kullan.",
-    "en": "The pairing code is shown larger, so the phone catches it sooner and from further away. Works best with PCGod 0.9.9 on the phone."
+    "tr": "Eşleştirme sayfasında açılan yana kaydırma çubuğu kaldırıldı; pencere artık hiçbir sayfada kaymıyor.",
+    "en": "The sideways scroll bar on the pairing page is gone; the window no longer scrolls on any page."
   }
 }
