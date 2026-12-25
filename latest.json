@@ -1,10 +1,10 @@
 {
-  "version": "0.7.2",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.2.exe",
-  "size": 6661684,
-  "sha256": "22784aaaf3889e47fec9cad1ca65fc3c50f146169d9d2ecc08adbcd390c5b8e1",
+  "version": "0.7.3",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.3.exe",
+  "size": 7153127,
+  "sha256": "f62aef97f4ba0a403c6fa62031da7203dc176ffd9283bc8df2a2f7cd2a81476e",
   "notes": {
-    "tr": "Telefonun izinleri için tek bir “Hepsine izin ver” anahtarı: onay sayfasında ve her telefonun sayfasında. Bu sayfalar artık pencereye tam sığıyor.",
-    "en": "One “Allow all” switch for a phone's permissions, on the approval page and each phone's page. Those pages now fit the window."
+    "tr": "Ev dışından erişim: Ayarlar → Ev dışından erişim ile telefonun mobil veride veya başka bir Wi-Fi'da bu bilgisayara ulaşır. Sunucu yok, ücret yok, her şey uçtan uca şifreli.",
+    "en": "Away from home: Settings → Away from home lets your phone reach this PC on mobile data or another Wi-Fi. No server, no cost, everything end-to-end encrypted."
   }
 }
