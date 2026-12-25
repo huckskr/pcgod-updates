@@ -1,10 +1,10 @@
 {
-  "version": "0.7.3",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.3.exe",
-  "size": 7153127,
-  "sha256": "f62aef97f4ba0a403c6fa62031da7203dc176ffd9283bc8df2a2f7cd2a81476e",
+  "version": "0.7.4",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.4.exe",
+  "size": 7190850,
+  "sha256": "8ce8cdf59b52cbd8c2125a244e5feabd15025c85cf9e5adb3fd80ad888e1cfc9",
   "notes": {
-    "tr": "Ev dışından erişim: Ayarlar → Ev dışından erişim ile telefonun mobil veride veya başka bir Wi-Fi'da bu bilgisayara ulaşır. Sunucu yok, ücret yok, her şey uçtan uca şifreli.",
-    "en": "Away from home: Settings → Away from home lets your phone reach this PC on mobile data or another Wi-Fi. No server, no cost, everything end-to-end encrypted."
+    "tr": "Ev dışından bağlanmak için evde önce bağlanmak gerekmez; özellik varsayılan olarak açık. Ekran paylaşımı artık akıcı video (30–60 kare/sn), ağa göre kendini ayarlar.",
+    "en": "No need to connect at home first to reach this PC away from home; it is on by default. Screen sharing is now smooth video (30–60 frames/s) that adapts to the network."
   }
 }
