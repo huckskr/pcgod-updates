@@ -12,15 +12,15 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="Manodei"><meta property="og:title" content="Privacy policy · Manodei"><meta property="og:description" content="Manodei: privacy policy"><meta property="og:url" content="https://manodei.com/privacy/"><meta property="og:locale" content="en_US"><meta property="og:image" content="https://manodei.com/og-en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1c1c1f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/a/b49baaadce/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/a/b49baaadce/site.css">
+<link rel="preload" href="/a/ffd80a4dcf/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/a/ffd80a4dcf/site.css">
 <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div id="top-mark"></div>
 <header class="bar"><div>
-<a class="brand" href="/"><img src="/mark.svg" alt="" width="34" height="34">Manodei</a>
+<a class="brand" href="/"><img src="/mark.svg" alt="" width="34" height="34"><span>Manodei<small lang="en">by Hugebyte Labs</small></span></a>
 <nav class="links" aria-label="Manodei"><a href="/#features">Features</a><a href="/#security">Security</a><a href="/#questions">Questions</a></nav>
 <nav class="lang" aria-label="Language"><a href="/privacy/" hreflang="en" lang="en" aria-label="English" aria-current="true">EN</a><a href="/tr/gizlilik/" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a></nav>
 
@@ -29,14 +29,14 @@
 <article class="doc"><div class="wrap"><h1>Privacy policy</h1><p class="small">28 December 2026</p>
 <p class="lead">In short: Manodei has no accounts, no ads, no trackers and no server that keeps your data. Your files, screen, camera and typing go straight between your phone and your PC, encrypted. Below are the details, and the third parties involved.</p>
 <h2>Who</h2>
-<p>This policy covers the Manodei Android app, the Manodei program for Windows and manodei.com. The party responsible is the developer of Manodei. Our contact address will be here when the app is released.</p>
+<p>This policy covers the Manodei Android app, the Manodei program for Windows and manodei.com. The party responsible is <strong>Hugebyte Labs</strong>. You can write to us at <a href="mailto:contact@hugebyte.link">contact@hugebyte.link</a>.</p>
 <h2>What reaches us</h2>
 <p>No data reaches us from the app or the program. We collect no usage statistics, crash reports or identifiers. If you e-mail us, your address and message stay in our mailbox, only so we can answer you; we delete them if you ask.</p>
 <h2>What stays on your devices</h2>
 <ul>
-<li><strong>On your phone:</strong> the names and identities of the PCs you paired, your settings and keys, the day you first used the app and a few usage counters. These don’t leave your phone. The phone’s identity key is locked with Android’s secure key store. The app’s data is not backed up to the cloud.</li>
+<li><strong>On your phone:</strong> the names and identities of the PCs you paired, your settings and keys, the day you first used the app, a few usage counters and, if you bought something, the proof of purchase Google Play gave. The proof goes to your own PC to be checked; it does not come to us. The phone’s identity key is locked with Android’s secure key store. The app’s data is not backed up to the cloud.</li>
 <li><strong>Your Windows password,</strong> only if you set up unlocking by fingerprint and choose to keep it, is stored encrypted on your phone and opens only with your fingerprint or screen lock.</li>
-<li><strong>On your PC:</strong> the phones you allowed, their permissions, your settings and a log file. What you type, file contents, keys and notification text are never written to the log.</li>
+<li><strong>On your PC:</strong> the phones you allowed, their permissions, what these phones are entitled to and their daily counters, your settings and a log file. What you type, file contents, keys and notification text are never written to the log.</li>
 </ul>
 <h2>What travels between your devices</h2>
 <p>Only what the feature you are using needs: finger movements, text, files, the screen or camera picture, sound, notifications. The connection is direct and end-to-end encrypted with TLS 1.3. We cannot see it.</p>
@@ -55,7 +55,8 @@
 <tr><th>Google ML Kit</th><td>Reads the pairing code on your phone; the picture does not leave it. Google collects technical measurements and device information about how this component runs and is used.</td></tr>
 <tr><th>ntfy.sh, BitTorrent DHT</th><td>So the two devices can find each other while use away from home is on. The note they leave is encrypted and short-lived; the service sees the IP address and the time, not what the note says.</td></tr>
 <tr><th>Google and Cloudflare STUN</th><td>So a device can learn its own outside address while use away from home is on. They see the IP address and the time.</td></tr>
-<tr><th>GitHub</th><td>The PC program looks here for a new version and downloads updates from here. The request carries the version number and the IP address.</td></tr>
+<tr><th>GitHub</th><td>The PC program looks here for a new version and for the list of withdrawn purchases, and downloads updates from here. The request carries the version number and the IP address; it says nothing about your purchase.</td></tr>
+<tr><th>Google (Android key list)</th><td>To check that the app on your phone is the real one, the PC program downloads Google’s list of phone keys that are no longer valid. Google sees the IP address; nothing about your phone is sent.</td></tr>
 <tr><th>Microsoft</th><td>If your PC has no WebView2, the installer downloads it from Microsoft.</td></tr>
 </tbody></table>
 <p>If you turn off use away from home on the phone and on the PC, ntfy.sh, the DHT and STUN are not contacted at all.</p>
@@ -64,9 +65,9 @@
 <h2>Deleting your data</h2>
 <p>Uninstalling the app deletes everything it kept on the phone. On Windows: Settings › Apps › Manodei › Uninstall; it asks whether to delete your settings and paired phones too. We hold no data of yours, so there is nothing to request from us. Because your data stays on your own devices, protecting it and backing it up is up to you; see the <a href="/terms/">terms of use</a>.</p>
 <h2>Rights, children, changes</h2>
-<p>You keep your rights under the GDPR, KVKK and similar laws. Manodei is not aimed at children and knowingly collects personal data from nobody. If this page changes, so does its date; we also announce an important change in the app.</p></div></article>
+<p>You keep your rights under the GDPR, KVKK and similar laws; write to <a href="mailto:contact@hugebyte.link">contact@hugebyte.link</a>. Manodei is not aimed at children and knowingly collects personal data from nobody. If this page changes, so does its date; we also announce an important change in the app.</p></div></article>
 </main>
-<footer><div class="wrap"><p>© 2026 Manodei</p><nav aria-label="Support"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms of use</a></nav><p class="tm">Manodei is provided as is; using it is the user’s own responsibility. Google Play and the Google Play logo are trademarks of Google LLC. Windows is a trademark of the Microsoft group of companies.</p></div></footer>
-<script type="module" src="/a/b49baaadce/site.js"></script>
+<footer><div class="wrap"><p>© 2026 <a href="https://hugebyte.link">Hugebyte Labs</a></p><nav aria-label="Support"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms of use</a><a href="mailto:contact@hugebyte.link">contact@hugebyte.link</a></nav><p class="tm">Manodei is provided as is; using it is the user’s own responsibility. Google Play and the Google Play logo are trademarks of Google LLC. Windows is a trademark of the Microsoft group of companies.</p></div></footer>
+<script type="module" src="/a/ffd80a4dcf/site.js"></script>
 </body>
 </html>

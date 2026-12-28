@@ -43,6 +43,8 @@ img, svg, canvas { display: block; }
 .bar.over::before { opacity: 1; }
 .bar > div { position: relative; display: flex; align-items: center; gap: 8px; min-height: 60px; padding: 6px 8px 6px 14px; }
 .brand { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 1.12rem; letter-spacing: -.015em; text-decoration: none; margin-right: auto; padding: 6px 8px 6px 0; }
+.brand span { display: grid; line-height: 1.15; }
+.brand small { font-size: .74rem; font-weight: 500; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
 .brand svg { width: 34px; height: 34px; }
 .links { display: flex; gap: 2px; margin-right: 10px; }
 .links a { padding: 11px 13px; font-size: .97rem; text-decoration: none; color: var(--muted); border-radius: 14px; transition: color .15s; }
