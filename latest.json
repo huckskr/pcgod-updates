@@ -1,10 +1,10 @@
 {
-  "version": "0.7.9",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.9.exe",
-  "size": 9114582,
-  "sha256": "cb5e56d63bdd1ce057e1a34c91e340c3e4b9e32e21595a15df186ea481211299",
+  "version": "0.8.1",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/Manodei-Kurulum-0.8.1.exe",
+  "size": 9198296,
+  "sha256": "558f9c21f8c7ed4ae350b469861305720880964787e780f200e9ac01e545cebf",
   "notes": {
-    "tr": "Uzaktan erişim uykudan ve ağ değişikliğinden sonra kendini hemen toparlar. Uykudaki bilgisayar telefondan internet üzerinden uyandırılabilir (yönlendirici yolu açtıysa).",
-    "en": "Away access recovers right after sleep or a network change. A sleeping PC can be woken from the phone over the internet (when the router opened the way)."
+    "tr": "PCGod'un yeni adı Manodei. Ayarların ve eşleşmiş telefonların olduğu gibi kalır. Kullanım koşulları, gizlilik ve açık kaynak lisansları artık Ayarlar'da. “Windows ile başlat” yeni açılmış Windows hesaplarında da çalışıyor.",
+    "en": "PCGod is now called Manodei. Your settings and paired phones stay as they are. The terms of use, privacy policy and open-source licences are in Settings. “Start with Windows” also works on new Windows accounts."
   }
 }
