@@ -1,10 +1,10 @@
 {
-  "version": "0.7.8",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.8.exe",
-  "size": 9154416,
-  "sha256": "1358148445c610438833b3052e6db49b099f7acf1b69c90d85f7fef05f3cb00c",
+  "version": "0.7.9",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.9.exe",
+  "size": 9114582,
+  "sha256": "cb5e56d63bdd1ce057e1a34c91e340c3e4b9e32e21595a15df186ea481211299",
   "notes": {
-    "tr": "Windows 10 desteği: telefon kamerası Windows 10'da da çalışır (Zoom, Teams, Discord, OBS), pencere köşeleri yuvarlak, eksikse WebView2 kurulur. Uzaktan erişim engellendiğinde kayıt dosyasının şişmesi düzeltildi.",
-    "en": "Windows 10 support: the phone camera works on Windows 10 too (Zoom, Teams, Discord, OBS), rounded window corners, WebView2 installed when missing. The log no longer grows when away access is blocked."
+    "tr": "Uzaktan erişim uykudan ve ağ değişikliğinden sonra kendini hemen toparlar. Uykudaki bilgisayar telefondan internet üzerinden uyandırılabilir (yönlendirici yolu açtıysa).",
+    "en": "Away access recovers right after sleep or a network change. A sleeping PC can be woken from the phone over the internet (when the router opened the way)."
   }
 }
