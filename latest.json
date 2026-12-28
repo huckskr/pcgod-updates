@@ -1,10 +1,10 @@
 {
-  "version": "0.7.7",
-  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.7.exe",
-  "size": 7204484,
-  "sha256": "95c88d14503a73dba31c3f85cc05e7f11df10c2a71d6745baaba380c8b076818",
+  "version": "0.7.8",
+  "url": "https://raw.githubusercontent.com/huckskr/pcgod-updates/main/dist/PCGod-Kurulum-0.7.8.exe",
+  "size": 9154416,
+  "sha256": "1358148445c610438833b3052e6db49b099f7acf1b69c90d85f7fef05f3cb00c",
   "notes": {
-    "tr": "Eşleştirme sayfasında açılan yana kaydırma çubuğu kaldırıldı; pencere artık hiçbir sayfada kaymıyor.",
-    "en": "The sideways scroll bar on the pairing page is gone; the window no longer scrolls on any page."
+    "tr": "Windows 10 desteği: telefon kamerası Windows 10'da da çalışır (Zoom, Teams, Discord, OBS), pencere köşeleri yuvarlak, eksikse WebView2 kurulur. Uzaktan erişim engellendiğinde kayıt dosyasının şişmesi düzeltildi.",
+    "en": "Windows 10 support: the phone camera works on Windows 10 too (Zoom, Teams, Discord, OBS), rounded window corners, WebView2 installed when missing. The log no longer grows when away access is blocked."
   }
 }
